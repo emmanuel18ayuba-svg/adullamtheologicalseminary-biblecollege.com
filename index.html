@@ -1,0 +1,1070 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Adullam Theological Seminary and Bible College</title>
+
+
+<style>
+
+/* GENERAL DESIGN */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+ 
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #252525;
+    line-height: 1.7;
+}
+
+:root {
+    --blue: #071d49;
+    --dark: #020d25;
+    --gold: #d6aa36;
+    --white: #ffffff;
+    --light: #f4f6fa;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+section {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-family: Georgia, serif;
+    color: var(--blue);
+    font-size: 34px;
+    margin-bottom: 40px;
+}
+
+/* HEADER */
+header {
+    background: var(--dark);
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 4px solid var(--gold);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.brand img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.brand h2 {
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: 27px;
+}
+
+.brand p {
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+/* HERO */
+.hero {
+    min-height: 650px;
+    background:
+        linear-gradient(rgba(2,13,37,.86), rgba(2,13,37,.88)),
+        url("assets/images/pic1.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 70px 20px;
+}
+
+.hero-content {
+    max-width: 950px;
+}
+
+.hero .welcome {
+    color: var(--gold);
+    font-weight: bold;
+    letter-spacing: 6px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 5vw, 65px);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero h2 {
+    color: var(--gold);
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.hero .tagline {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero .subtagline {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 30px;
+    background: var(--gold);
+    color: var(--dark);
+    text-decoration: none;
+    padding: 15px 35px;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.button:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+/* INTRODUCTION */
+.introduction {
+    text-align: center;
+}
+
+.introduction p {
+    max-width: 900px;
+    margin: auto;
+    font-size: 17px;
+}
+
+.introduction h3 {
+    color: #a57b16;
+    margin-top: 25px;
+}
+
+/* ABOUT HIGHLIGHTS */
+.highlights {
+    background: var(--light);
+}
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.highlight {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-bottom: 4px solid var(--gold);
+    border-radius: 7px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.07);
+}
+
+.highlight h3 {
+    color: var(--blue);
+    margin-bottom: 12px;
+}
+
+/* PROGRAMMES */
+.programmes {
+    background: white;
+}
+
+.programme-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.programme-card {
+    background: var(--blue);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 7px;
+    border-bottom: 4px solid var(--gold);
+    transition: .3s;
+}
+
+.programme-card:hover {
+    transform: translateY(-7px);
+}
+
+.programme-card h3 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+/* TRAINING */
+.training {
+    background: var(--light);
+}
+
+.training-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.training-item {
+    background: var(--blue);
+    color: white;
+    padding: 22px;
+    border-left: 5px solid var(--gold);
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* THEOLOGY */
+.theology {
+    background: white;
+}
+
+.theology-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.theology-item {
+    padding: 20px;
+    background: var(--light);
+    border-left: 4px solid var(--gold);
+    color: var(--blue);
+    font-weight: bold;
+}
+
+
+.home-gallery {
+    padding: 65px 8%;
+    text-align: center;
+    background: #f5f7fc;
+}
+
+.home-gallery h2 {
+    color: #08265c;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.home-gallery p {
+    margin-bottom: 30px;
+}
+
+.home-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.home-gallery-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
+
+.home-gallery > a {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 25px;
+    background: #d5a52d;
+    color: #071b49;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+@media(max-width: 650px) {
+    .home-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home-gallery-grid img {
+        height: 170px;
+    }
+}
+
+
+.recognition-section {
+    padding: 75px 8%;
+    background: linear-gradient(135deg, #061638, #102e66);
+    color: white;
+    text-align: center;
+}
+
+.recognition-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.recognition-label {
+    color: #e5b83f;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.recognition-section h2 {
+    font-size: 30px;
+    margin: 18px 0;
+}
+
+.gold-line {
+    width: 90px;
+    height: 4px;
+    background: #e5b83f;
+    margin: 20px auto 35px;
+}
+
+.recognition-card,
+.partner-card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid #e5b83f;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.recognition-card h3,
+.partner-card h3,
+.partnership-heading {
+    color: #e5b83f;
+    margin-bottom: 15px;
+}
+
+.recognition-card p,
+.partner-card p {
+    line-height: 1.8;
+}
+
+.partnership-heading {
+    margin-top: 40px;
+}
+
+.partner-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.recognition-footer {
+    color: #e5b83f;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-top: 30px;
+}
+
+@media(max-width:650px) {
+    .partner-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+
+<!-- ADULLAM PHOTO GALLERY -->
+<section class="gallery" id="gallery">
+    <div class="container">
+
+        <h2 class="section-title">LIFE AT ADULLAM</h2>
+
+        <p class="gallery-intro">
+            Training, equipping and transforming men for ministry.
+        </p>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="assets/images/pic1.jpg" alt="Adullam Picture 1">
+            </div>
+
+            <div class="gallery-item">
+                <img src="assets/images/pic2.jpg" alt="Adullam Picture 2">
+            </div>
+
+            <div class="gallery-item">
+                <img src="assets/images/pic3.jpg" alt="Adullam Picture 3">
+            </div>
+
+            <div class="gallery-item">
+                <img src="assets/images/pic4.jpg" alt="Adullam Picture 4">
+            </div>
+
+            <div class="gallery-item">
+                <img src="assets/images/pic5.jpg" alt="Adullam Picture 5">
+            </div>
+
+            <div class="gallery-item">
+                <img src="assets/images/pic6.jpg" alt="Adullam Picture 6">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+/* AFFILIATION */
+.affiliation {
+    background: var(--blue);
+    color: white;
+    text-align: center;
+}
+
+.affiliation h2 {
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: 32px;
+}
+
+.affiliation p {
+    font-size: 19px;
+    margin-top: 15px;
+}
+
+/* ADMISSIONS */
+.admissions {
+    background: linear-gradient(120deg, var(--blue), var(--dark));
+    color: white;
+    text-align: center;
+}
+
+.admissions h2 {
+    font-family: Georgia, serif;
+    color: var(--gold);
+    font-size: 45px;
+}
+
+.admissions h3 {
+    margin: 15px 0;
+}
+
+.admissions p {
+    max-width: 750px;
+    margin: 12px auto;
+}
+
+/* CONTACT */
+.contact {
+    background: var(--light);
+    text-align: center;
+}
+
+.contact-info {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 8px;
+    border-top: 5px solid var(--gold);
+}
+
+.contact-info p {
+    margin: 12px 0;
+}
+
+/* FOOTER */
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    border-top: 4px solid var(--gold);
+}
+
+footer h2 {
+    color: var(--gold);
+    font-family: Georgia, serif;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media(max-width: 850px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .highlight-grid,
+    .programme-grid,
+    .training-grid,
+    .theology-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        justify-content: center;
+    }
+}
+
+@media(max-width: 550px) {
+    .brand {
+        flex-direction: column;
+    }
+
+    .brand h2 {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 13px;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .highlight-grid,
+    .programme-grid,
+    .training-grid,
+    .theology-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 60px 0;
+    }
+}
+
+
+/* ACCREDITATION AND PARTNERSHIPS */
+
+.recognition-section {
+    padding: 80px 8%;
+    background: linear-gradient(135deg, #061638, #102e66);
+    color: white;
+    text-align: center;
+}
+
+.recognition-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.recognition-label {
+    color: #e5b83f;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.recognition-section h2 {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.gold-line {
+    width: 90px;
+    height: 4px;
+    background: #e5b83f;
+    margin: 20px auto 35px;
+}
+
+.recognition-card,
+.partner-card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(229,184,63,0.6);
+    padding: 30px;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+.recognition-icon {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.recognition-card h3,
+.partner-card h3 {
+    color: #e5b83f;
+    margin-bottom: 15px;
+}
+
+.recognition-card p,
+.partner-card p {
+    line-height: 1.8;
+}
+
+.partnership-heading {
+    margin: 45px 0 20px;
+    color: #e5b83f;
+}
+
+.partner-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.partner-card span {
+    color: #e5b83f;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.recognition-footer {
+    color: #e5b83f;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-top: 35px;
+}
+
+@media (max-width: 650px) {
+    .partner-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .recognition-section h2 {
+        font-size: 24px;
+    }
+}
+
+
+.recognition-section {
+    padding: 75px 8%;
+    background: linear-gradient(135deg, #061638, #102e66);
+    color: white;
+    text-align: center;
+}
+
+.recognition-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.recognition-label {
+    color: #e5b83f;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.recognition-section h2 {
+    font-size: 30px;
+    margin: 18px 0;
+}
+
+.gold-line {
+    width: 90px;
+    height: 4px;
+    background: #e5b83f;
+    margin: 20px auto 35px;
+}
+
+.recognition-card,
+.partner-card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid #e5b83f;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.recognition-card h3,
+.partner-card h3,
+.partnership-heading {
+    color: #e5b83f;
+    margin-bottom: 15px;
+}
+
+.recognition-card p,
+.partner-card p {
+    line-height: 1.8;
+}
+
+.partnership-heading {
+    margin-top: 40px;
+}
+
+.partner-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+@media(max-width:650px) {
+    .partner-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+    <div class="brand">
+        <img src="ADULLAM%20LOGO.jpg" alt="Adullam Theological Seminary Logo">
+
+        <div>
+            <h2>ADULLAM</h2>
+            <p>THEOLOGICAL SEMINARY AND BIBLE COLLEGE</p>
+        </div>
+    </div>
+
+    
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="academics.html">Academics</a>
+    <a href="admissions.html">Admissions</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact Us</a>
+</nav>
+
+
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="welcome">WELCOME TO</p>
+
+        <h1>ADULLAM THEOLOGICAL SEMINARY AND BIBLE COLLEGE</h1>
+
+        <h2>THE PLACE OF MAKING AND TRANSFORMATION OF MEN.</h2>
+
+        <p class="tagline">TRAIN • EQUIP • TRANSFORM</p>
+
+        <p class="subtagline">FOR YOUR VALUE ENHANCEMENT</p>
+
+        <a href="#admissions" class="button">ENROL NOW</a>
+
+    </div>
+
+</section>
+
+<!-- INTRODUCTION -->
+<section class="introduction" id="about">
+
+    <div class="container">
+
+        <h2 class="section-title">YOUR CALLING. OUR MISSION.</h2>
+
+        <p>
+            Are you called into ministry? Do you desire to become a
+            balanced, knowledgeable and well-equipped minister of God?
+            Adullam is here to help fulfil ministry calling through
+            sound theological education, ministerial training and
+            leadership development.
+        </p>
+
+        <h3>We offer you what it takes to become a balanced minister of God.</h3>
+
+    </div>
+
+</section>
+
+
+<!-- ACCREDITATION AND PARTNERSHIPS -->
+<section class="recognition-section">
+    <div class="recognition-container">
+
+        <span class="recognition-label">INSTITUTIONAL RECOGNITION</span>
+
+        <h2>ACCREDITATION & PARTNERSHIPS</h2>
+
+        <div class="gold-line"></div>
+
+        <div class="recognition-card">
+            <div class="recognition-icon">🏛️</div>
+            <h3>ACCREDITATION</h3>
+            <p>
+                Accredited by the Nigerian Council for
+                Theological Studies and Christian Education.
+            </p>
+        </div>
+
+        <h3 class="partnership-heading">OUR INSTITUTIONAL PARTNERS</h3>
+
+        <div class="partner-grid">
+
+            <div class="partner-card">
+                <span>01</span>
+                <h3>London Academy of Technology and Management</h3>
+                <p>Institutional Partner</p>
+            </div>
+
+            <div class="partner-card">
+                <span>02</span>
+                <h3>Joy Bible College and Seminary, USA</h3>
+                <p>Institutional Partner</p>
+            </div>
+
+        </div>
+
+        <p class="recognition-footer">
+            TRAIN • EQUIP • TRANSFORM
+        </p>
+
+    </div>
+</section>
+
+
+<!-- HIGHLIGHTS -->
+<section class="highlights">
+
+    <div class="container">
+
+        <h2 class="section-title">WHY CHOOSE ADULLAM?</h2>
+
+        <div class="highlight-grid">
+
+            <div class="highlight">
+                <h3>SOUND THEOLOGY</h3>
+                <p>Grow in biblical knowledge and theological understanding.</p>
+            </div>
+
+            <div class="highlight">
+                <h3>MINISTERIAL TRAINING</h3>
+                <p>Develop your calling through structured ministerial training.</p>
+            </div>
+
+            <div class="highlight">
+                <h3>LEADERSHIP DEVELOPMENT</h3>
+                <p>Build the knowledge and skills needed for Christian leadership.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROGRAMMES -->
+<section class="programmes" id="programmes">
+
+    <div class="container">
+
+        <h2 class="section-title">OUR CERTIFICATION PROGRAMMES</h2>
+
+        <div class="programme-grid">
+
+            <div class="programme-card">
+                <h3>GENERAL CERTIFICATE</h3>
+                <p>General Certificate in Theology</p>
+            </div>
+
+            <div class="programme-card">
+                <h3>DIPLOMA</h3>
+                <p>Diploma in Theology</p>
+            </div>
+
+            <div class="programme-card">
+                <h3>BACHELOR</h3>
+                <p>Bachelor in Theology</p>
+            </div>
+
+            <div class="programme-card">
+                <h3>MASTERS</h3>
+                <p>Masters in Theology</p>
+            </div>
+
+            <div class="programme-card">
+                <h3>DOCTORATE</h3>
+                <p>Doctor in Theology</p>
+            </div>
+
+            <div class="programme-card">
+                <h3>DOCTOR OF DIVINITY</h3>
+                <p>D.D. – Doctor in Divinity</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- OTHER TRAINING -->
+<section class="training" id="training">
+
+    <div class="container">
+
+        <h2 class="section-title">OTHER TRAINING PROGRAMMES</h2>
+
+        <div class="training-grid">
+
+            <div class="training-item">PROPHETIC MINISTRY</div>
+            <div class="training-item">CHRISTIAN LEADERSHIP</div>
+            <div class="training-item">BIBLE COURSES</div>
+            <div class="training-item">CHURCH ADMINISTRATION</div>
+            <div class="training-item">CHURCH MANAGEMENT</div>
+            <div class="training-item">MINISTERIAL DEVELOPMENT</div>
+            <div class="training-item">CHAPLAINCY</div>
+            <div class="training-item">BISHOPRIC</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- THEOLOGY -->
+<section class="theology">
+
+    <div class="container">
+
+        <h2 class="section-title">MAJOR DIVISIONS OF THEOLOGY</h2>
+
+        <div class="theology-grid">
+
+            <div class="theology-item">BIBLIOLOGY</div>
+            <div class="theology-item">SOTERIOLOGY</div>
+            <div class="theology-item">ANTHROPOLOGY</div>
+            <div class="theology-item">ANGELOLOGY</div>
+            <div class="theology-item">THEOLOGY PROPER</div>
+            <div class="theology-item">ESCHATOLOGY</div>
+            <div class="theology-item">ECCLESIOLOGY</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- AFFILIATION -->
+<section class="affiliation">
+
+    <div class="container">
+
+        <h2>OUR AFFILIATION</h2>
+
+        <p>Affiliate of Anointed University, South Africa.</p>
+
+    </div>
+
+</section>
+
+<!-- ADMISSIONS -->
+<section class="admissions" id="admissions">
+
+    <div class="container">
+
+        <h2>ENROL NOW!</h2>
+
+        <h3>PROCRASTINATION IS DANGEROUS!</h3>
+
+        <p><strong>OUR SCHOOL FEES ARE FREE!</strong></p>
+
+        <p>
+            Don't miss this opportunity to grow in knowledge,
+            grace and ministerial excellence.
+        </p>
+
+        <a href="#contact" class="button">CONTACT US TODAY</a>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <div class="container">
+
+        <h2 class="section-title">CONTACT ADULLAM</h2>
+
+        <div class="contact-info">
+
+            <h3>MAIN CAMPUS</h3>
+
+            <p>8, Timothy Omotosho Avenue, Abule-Ijoko, Lemode, Ogun State, Nigeria.</p>
+
+            <h3>PHONE NUMBERS</h3>
+
+            <p>09022255800, 09117310865</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="container">
+
+        <h2>ADULLAM THEOLOGICAL SEMINARY AND BIBLE COLLEGE</h2>
+
+        <p>TRAIN • EQUIP • TRANSFORM</p>
+
+        <p>THE PLACE OF MAKING AND TRANSFORMATION OF MEN.</p>
+
+        <p>© 2026 ADULLAM THEOLOGICAL SEMINARY AND BIBLE COLLEGE.</p>
+
+        <p>ALL RIGHTS RESERVED.</p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

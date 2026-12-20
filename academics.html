@@ -1,0 +1,464 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Academics | Adullam Theological Seminary</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --blue: #071d49;
+    --dark: #020d25;
+    --gold: #d6aa36;
+    --light: #f4f6fa;
+    --white: #fff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+header {
+    background: var(--dark);
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 4px solid var(--gold);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.brand h2 {
+    color: var(--gold);
+    font-family: Georgia, serif;
+}
+
+.brand p {
+    font-size: 10px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.hero {
+    background: linear-gradient(120deg, var(--blue), var(--dark));
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 5vw, 55px);
+    color: var(--gold);
+}
+
+.hero p {
+    margin-top: 12px;
+    letter-spacing: 2px;
+}
+
+section {
+    padding: 75px 0;
+}
+
+.section-title {
+    color: var(--blue);
+    font-family: Georgia, serif;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.intro {
+    text-align: center;
+}
+
+.intro p {
+    max-width: 850px;
+    margin: auto;
+}
+
+.programmes {
+    background: var(--light);
+}
+
+.programme-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.programme-card {
+    background: white;
+    padding: 30px 22px;
+    border-radius: 7px;
+    border-bottom: 5px solid var(--gold);
+    box-shadow: 0 5px 20px rgba(0,0,0,.07);
+    transition: .3s;
+}
+
+.programme-card:hover {
+    transform: translateY(-7px);
+}
+
+.programme-card h3 {
+    color: var(--blue);
+    margin-bottom: 12px;
+}
+
+.programme-card p {
+    font-size: 14px;
+}
+
+.theology-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.theology-card {
+    background: var(--blue);
+    color: white;
+    padding: 25px;
+    border-radius: 5px;
+    border-left: 5px solid var(--gold);
+}
+
+.theology-card h3 {
+    color: var(--gold);
+    margin-bottom: 8px;
+}
+
+.types {
+    background: var(--light);
+}
+
+.types-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.type-card {
+    background: white;
+    padding: 23px;
+    border-left: 5px solid var(--gold);
+    color: var(--blue);
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0,0,0,.05);
+}
+
+.training-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.training-card {
+    background: var(--dark);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 4px solid var(--gold);
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.cta {
+    background: var(--blue);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.cta h2 {
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: 35px;
+}
+
+.cta p {
+    margin-top: 15px;
+}
+
+.cta a {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--dark);
+    padding: 13px 30px;
+    margin-top: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 4px solid var(--gold);
+}
+
+footer h3 {
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+footer p {
+    font-size: 13px;
+    margin: 7px 0;
+}
+
+@media(max-width: 750px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .programme-grid,
+    .theology-grid,
+    .training-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        justify-content: center;
+    }
+}
+
+@media(max-width: 500px) {
+    .programme-grid,
+    .theology-grid,
+    .training-grid,
+    .types-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 55px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+        <img src="assets/images/logo.png" alt="Adullam Logo">
+        <div>
+            <h2>ADULLAM</h2>
+            <p>THEOLOGICAL SEMINARY AND BIBLE COLLEGE</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="academics.html">ACADEMICS</a>
+        <a href="admissions.html">ADMISSIONS</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>OUR ACADEMIC PROGRAMMES</h1>
+        <p>TRAIN • EQUIP • TRANSFORM</p>
+        <p>FOR YOUR VALUE ENHANCEMENT</p>
+    </div>
+</section>
+
+<section class="intro">
+    <div class="container">
+        <h2 class="section-title">ACADEMIC EXCELLENCE IN THEOLOGY</h2>
+        <p>
+            Adullam provides theological education and ministerial
+            training designed to develop biblical understanding,
+            theological knowledge and ministerial leadership.
+        </p>
+    </div>
+</section>
+
+<section class="programmes">
+    <div class="container">
+        <h2 class="section-title">CERTIFICATION PROGRAMMES</h2>
+
+        <div class="programme-grid">
+
+            <div class="programme-card">
+                <h3>GENERAL CERTIFICATE IN THEOLOGY</h3>
+                <p>Foundational theological learning and biblical studies.</p>
+            </div>
+
+            <div class="programme-card">
+                <h3>DIPLOMA IN THEOLOGY</h3>
+                <p>Structured theological education and ministerial development.</p>
+            </div>
+
+            <div class="programme-card">
+                <h3>BACHELOR IN THEOLOGY</h3>
+                <p>Advanced theological learning and biblical understanding.</p>
+            </div>
+
+            <div class="programme-card">
+                <h3>MASTERS IN THEOLOGY</h3>
+                <p>Higher-level theological study and ministerial development.</p>
+            </div>
+
+            <div class="programme-card">
+                <h3>DOCTOR IN THEOLOGY</h3>
+                <p>Advanced theological study.</p>
+            </div>
+
+            <div class="programme-card">
+                <h3>DOCTOR IN DIVINITY (D.D.)</h3>
+                <p>Doctor of Divinity programme.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2 class="section-title">MAJOR DIVISIONS OF THEOLOGY</h2>
+
+        <div class="theology-grid">
+
+            <div class="theology-card">
+                <h3>BIBLIOLOGY</h3>
+                <p>The study of the Bible and the Scriptures.</p>
+            </div>
+
+            <div class="theology-card">
+                <h3>SOTERIOLOGY</h3>
+                <p>The study of salvation.</p>
+            </div>
+
+            <div class="theology-card">
+                <h3>ANTHROPOLOGY</h3>
+                <p>The theological study of humanity.</p>
+            </div>
+
+            <div class="theology-card">
+                <h3>ANGELOLOGY</h3>
+                <p>The study of angels.</p>
+            </div>
+
+            <div class="theology-card">
+                <h3>THEOLOGY PROPER</h3>
+                <p>The study of God.</p>
+            </div>
+
+            <div class="theology-card">
+                <h3>ESCHATOLOGY</h3>
+                <p>The study of last things.</p>
+            </div>
+
+            <div class="theology-card">
+                <h3>ECCLESIOLOGY</h3>
+                <p>The study of the Church.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="types">
+    <div class="container">
+        <h2 class="section-title">TYPES OF THEOLOGY</h2>
+
+        <div class="types-grid">
+            <div class="type-card">PROPER THEOLOGY</div>
+            <div class="type-card">BIBLICAL THEOLOGY</div>
+            <div class="type-card">SPECULATIVE THEOLOGY</div>
+            <div class="type-card">POLEMIC THEOLOGY</div>
+            <div class="type-card">DOGMATIC THEOLOGY</div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2 class="section-title">MINISTERIAL TRAINING</h2>
+
+        <div class="training-grid">
+            <div class="training-card">PROPHETIC MINISTRY</div>
+            <div class="training-card">CHRISTIAN LEADERSHIP</div>
+            <div class="training-card">BIBLE COURSES</div>
+            <div class="training-card">CHURCH ADMINISTRATION</div>
+            <div class="training-card">CHURCH MANAGEMENT</div>
+            <div class="training-card">MINISTERIAL DEVELOPMENT</div>
+            <div class="training-card">CHAPLAINCY</div>
+            <div class="training-card">BISHOPRIC</div>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container">
+        <h2>GROW IN KNOWLEDGE AND GRACE</h2>
+        <p>We offer you what it takes to become a balanced minister of God.</p>
+        <p><strong>OUR SCHOOL FEES ARE FREE!</strong></p>
+        <a href="admissions.html">ENROL NOW</a>
+    </div>
+</section>
+
+<footer>
+    <h3>ADULLAM THEOLOGICAL SEMINARY AND BIBLE COLLEGE</h3>
+    <p>TRAIN • EQUIP • TRANSFORM</p>
+    <p>1, Tinsolity Omotosho Avenue, Abule-Ijoko, Ogun State.</p>
+    <p>08063217499 | 08099555628 | 08167708687</p>
+    <p>© 2026 ADULLAM. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Adullam Theological Seminary</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.8;
+}
+
+:root {
+    --blue: #071d49;
+    --dark: #020d25;
+    --gold: #d6aa36;
+    --light: #f4f6fa;
+}
+
+header {
+    background: var(--dark);
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-bottom: 4px solid var(--gold);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.brand h2 {
+    color: var(--gold);
+    font-family: Georgia, serif;
+}
+
+.brand p {
+    font-size: 10px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.hero {
+    background: linear-gradient(120deg, #071d49, #020d25);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 5vw, 50px);
+    color: var(--gold);
+}
+
+.hero p {
+    margin-top: 15px;
+    letter-spacing: 2px;
+}
+
+section {
+    padding: 75px 0;
+}
+
+h2.section-title {
+    color: var(--blue);
+    font-family: Georgia, serif;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.intro {
+    text-align: center;
+}
+
+.intro p {
+    max-width: 900px;
+    margin: auto;
+    font-size: 17px;
+}
+
+.mission {
+    background: var(--light);
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.mission-card {
+    background: white;
+    padding: 35px;
+    border-top: 5px solid var(--gold);
+    box-shadow: 0 5px 20px rgba(0,0,0,.06);
+}
+
+.mission-card h3 {
+    color: var(--blue);
+    margin-bottom: 15px;
+}
+
+.foundation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.foundation-card {
+    background: var(--blue);
+    color: white;
+    padding: 23px;
+    text-align: center;
+    border-radius: 5px;
+    border-bottom: 4px solid var(--gold);
+    font-weight: bold;
+}
+
+.statement {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.statement h2 {
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #020817;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 4px solid var(--gold);
+}
+
+footer h3 {
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+@media(max-width: 700px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .mission-grid,
+    .foundation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        justify-content: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">
+       <img src="ADULLAM%20LOGO.jpg" alt="Adullam Theological Seminary Logo">
+        <div>
+            <h2>ADULLAM</h2>
+            <p>THEOLOGICAL SEMINARY AND BIBLE COLLEGE</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT US</a>
+        <a href="index.html#programmes">PROGRAMMES</a>
+        <a href="index.html#admissions">ADMISSIONS</a>
+        <a href="index.html#gallery">GALLERY</a>
+        <a href="index.html#contact">CONTACT</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>ABOUT ADULLAM</h1>
+        <p>THE PLACE OF MAKING AND TRANSFORMATION OF MEN.</p>
+        <p>TRAIN • EQUIP • TRANSFORM</p>
+    </div>
+</section>
+
+<section class="intro">
+    <div class="container">
+        <h2 class="section-title">WHO WE ARE</h2>
+
+        <p>
+            ADULLAM THEOLOGICAL SEMINARY AND BIBLE COLLEGE
+            is committed to sound theological education,
+            ministerial training and leadership development.
+
+            We seek to help those called into ministry become
+            balanced, knowledgeable and well-equipped ministers
+            of God through theological learning and ministerial development.
+        </p>
+    </div>
+</section>
+
+<section class="mission">
+    <div class="container">
+
+        <h2 class="section-title">OUR PURPOSE AND COMMITMENT</h2>
+
+        <div class="mission-grid">
+
+            <div class="mission-card">
+                <h3>OUR VISION</h3>
+                <p>
+                    To contribute to the making and transformation
+                    of men through theological education,
+                    ministerial training and leadership development.
+                </p>
+            </div>
+
+            <div class="mission-card">
+                <h3>OUR MISSION</h3>
+                <p>
+                    To train, equip and transform individuals
+                    through sound theological education and
+                    ministerial development for their value enhancement.
+                </p>
+            </div>
+
+            <div class="mission-card">
+                <h3>OUR COMMITMENT</h3>
+                <p>
+                    To provide theological knowledge and ministerial
+                    training that support the development of balanced
+                    and knowledgeable ministers of God.
+                </p>
+            </div>
+
+            <div class="mission-card">
+                <h3>OUR MOTTO</h3>
+                <p>
+                    TRAIN • EQUIP • TRANSFORM
+                    <br>
+                    FOR YOUR VALUE ENHANCEMENT.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+
+        <h2 class="section-title">OUR THEOLOGICAL FOUNDATION</h2>
+
+        <div class="foundation-grid">
+            <div class="foundation-card">BIBLIOLOGY</div>
+            <div class="foundation-card">SOTERIOLOGY</div>
+            <div class="foundation-card">ANTHROPOLOGY</div>
+            <div class="foundation-card">ANGELOLOGY</div>
+            <div class="foundation-card">THEOLOGY PROPER</div>
+            <div class="foundation-card">ESCHATOLOGY</div>
+            <div class="foundation-card">ECCLESIOLOGY</div>
+        </div>
+
+    </div>
+</section>
+
+<section class="statement">
+    <div class="container">
+        <h2>YOUR CALLING. OUR MISSION.</h2>
+        <p>
+            We offer you what it takes to become
+            a balanced minister of God.
+        </p>
+    </div>
+</section>
+
+<section class="intro">
+    <div class="container">
+        <h2 class="section-title">OUR AFFILIATION</h2>
+        <p>Affiliate of THE NIGERIAN COUNCIL FOR THEOLOGICAL STUDIES AND CHRISTIAN EDUCATION.</p>
+        <h2 class="section-title"> PARTNERSHIP </h2>
+        <p>THE LONDON ACADEMY OF TECHNOLOGY AND MANAGEMENT</p>
+         <p>JOY BIBLE COLLEGE AND SEMINARY, USA.</p>
+    </div>
+</section>
+
+
+
+<footer>
+    <h3>ADULLAM THEOLOGICAL SEMINARY AND BIBLE COLLEGE</h3>
+    <p>TRAIN • EQUIP • TRANSFORM</p>
+    <p>1, Tinsolity Omotosho Avenue, Abule-Ijoko, Ogun State.</p>
+    <p>09022255800 | 08099555628 | 08167708687</p>
+    <p>© 2026 ADULLAM. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
